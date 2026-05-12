@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Sound Horn Digital</title>
+    <meta name="description" content="View our successful film promotions and digital marketing campaigns.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <style>
+        .campaign-card {
+            background: var(--white);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 40px;
+            display: flex;
+            transition: var(--transition);
+        }
+        .campaign-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }.campaign-img {
+    width: 220px;
+    height: 330px;
+    background: var(--bg-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-light);
+    flex-shrink: 0;
+    overflow: hidden;
+}
+.campaign-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+        
+        .campaign-content {
+            width: 60%;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .campaign-tags span {
+            display: inline-block;
+            padding: 6px 12px;
+            background: var(--secondary-blue);
+            color: var(--primary-blue);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-right: 8px;
+            margin-bottom: 12px;
+        }
+        
+        .year-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .year-card {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 20px;
+}
+        .year-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+       .year-img {
+    width: 220px;
+    height: 330px;
+    background: var(--soft-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dark);
+    font-weight: 500;
+    overflow: hidden;
+    margin: 0 auto;
+}
+.year-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+        .year-info {
+            padding: 20px;
+            text-align: center;
+        }
+        .stat-highlight {
+            color: var(--primary-blue);
+            font-weight: 600;
+            margin-top: 8px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+              .campaign-card {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 20px;
+    }
+
+            .campaign-content {
+        width: 100%;
+    }
+
+    .campaign-img {
+        width: 220px;
+        height: 330px;
+    }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
+                <img src="images/logo.png" alt="Logo" style="height: 150px; width: auto;">
+                Sound Horn
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="btn btn-primary" style="color: white;">Contact Us</a></li>
+            </ul>
+            
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 data-aos="fade-up">Our Work Speaks <span style="color: var(--primary-orange);">Louder Than Words</span></h1>
+            <p data-aos="fade-up" data-aos-delay="100">Explore our most successful film campaigns and brand promotions</p>
+        </div>
+    </header>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip" style="background: var(--primary-blue); color: white; padding: 40px 0;">
+        <div class="container">
+            <div class="team-grid" style="text-align: center;">
+                <div data-aos="fade-up">
+                    <div style="font-size: 2.5rem; font-weight: 700;">100+</div>
+                    <div style="font-size: 0.9rem; opacity: 0.9;">Movies Promoted</div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <div style="font-size: 2.5rem; font-weight: 700;">1M+</div>
+                    <div style="font-size: 0.9rem; opacity: 0.9;">Audience Reach</div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <div style="font-size: 2.5rem; font-weight: 700;">High</div>
+                    <div style="font-size: 0.9rem; opacity: 0.9;">Engagement Rates</div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <div style="font-size: 2.5rem; font-weight: 700;">50+</div>
+                    <div style="font-size: 0.9rem; opacity: 0.9;">Trusted by Brands</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Campaigns -->
+    <section class="section-padding" style="background-color: var(--bg-light);">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up" style="margin-bottom: 50px;">
+                <span class="section-subtitle">The Best of Sound Horn</span>
+                <h2>Featured Campaigns</h2>
+            </div>
+
+            <!-- Campaign 1 -->
+            <div class="campaign-card" data-aos="fade-up">
+                <div class="campaign-img"><img src="images/pic10.jpeg" alt="pic10"></div>
+                <div class="campaign-content">
+                    <div class="campaign-tags">
+                        <span>Instagram</span> <span>YouTube</span> <span>PR</span>
+                    </div>
+                    <h3 style="font-size: 2rem; margin-bottom: 10px;">Blockbuster Release 2025</h3>
+                    <p><strong>Strategy:</strong> We created a highly engaging pre-release buzz using influencer collaborations and AR filters on Instagram, followed by a massive YouTube ad blitz.</p>
+                    <p><strong>Results:</strong> Achieved over 15 Million trailer views within 24 hours and trended #1 on Twitter nationwide.</p>
+                </div>
+            </div>
+
+            <!-- Campaign 2 -->
+            <div class="campaign-card" data-aos="fade-up">
+                <div class="campaign-img"><img src="images/pic11.jpeg" alt="pic11"></div>
+                <div class="campaign-content">
+                    <div class="campaign-tags">
+                        <span>Performance Ads</span> <span>Meta</span> <span>Google</span>
+                    </div>
+                    <h3 style="font-size: 2rem; margin-bottom: 10px;">D2C Brand Scaling</h3>
+                    <p><strong>Strategy:</strong> Implemented a full-funnel performance marketing strategy, utilizing lookalike audiences and dynamic product ads to lower CAC.</p>
+                    <p><strong>Results:</strong> 300% increase in ROAS and a 40% reduction in customer acquisition cost over 3 months.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Year-wise Portfolio: 2025 -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 data-aos="fade-up" style="margin-bottom: 30px; border-bottom: 2px solid var(--bg-light); padding-bottom: 10px;">2025 Campaigns</h2>
+            
+            <div class="year-grid">
+                <!-- 1 -->
+                <div class="year-card" data-aos="fade-up">
+                    <div class="year-img"><img src="images/pic12.jpeg" alt="pic12"></div>
+                    <div class="year-info">
+                        <h4>கம்பி கட்ன கதை</h4>
+                        <div class="stat-highlight"><i class="fas fa-fire"></i> 5M+ Engagement</div>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="year-img"><img src="images/pic13.jpeg" alt="pic13"></div>
+                    <div class="year-info">
+                        <h4>BlackMail</h4>
+                        <div class="stat-highlight"><i class="fas fa-heart"></i> 10M+ Video Views</div>
+                    </div>
+                </div>
+                <!-- 3 -->
+                  <div class="year-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="year-img"><img src="images/pic14.jpeg" alt="pic14"></div>
+                    <div class="year-info">
+                        <h4>குற்றம் புதிது</h4>
+                        <div class="stat-highlight"><i class="fas fa-heart"></i> 10M+ Video Views</div>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="year-img"><img src="images/pic15.jpeg" alt="pic15"></div>
+                    <div class="year-info">
+                        <h4>கெவி</h4>
+                        <div class="stat-highlight"><i class="fas fa-users"></i> 2M+ Reach</div>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div class="year-card" data-aos="fade-up">
+                    <div class="year-img"><img src="images/pic16.jpeg" alt="pic16"></div>
+                    <div class="year-info">
+                        <h4>Phoenix</h4>
+                        <div class="stat-highlight"><i class="fas fa-laugh"></i> 500K+ Shares</div>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="year-img"><img src="images/pic17.jpeg" alt="pic17"></div>
+                    <div class="year-info">
+                        <h4>Angikaaram</h4>
+                        <div class="stat-highlight"><i class="fas fa-eye"></i> 3M+ Trailer Views</div>
+                    </div>
+                </div>
+                <!-- 7 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="year-img"><img src="images/poster-idlikadai.jpeg" alt="idlikadai"></div>
+                    <div class="year-info">
+                        <h4>இட்லி கடை</h4>
+                        <div class="stat-highlight"><i class="fas fa-globe"></i> 20M+ Impressions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Year-wise Portfolio: 2024 -->
+    <section class="section-padding" style="background-color: var(--bg-light);">
+        <div class="container">
+            <h2 data-aos="fade-up" style="margin-bottom: 30px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px;">2024 Campaigns</h2>
+            
+            <div class="year-grid">
+                <!-- 1 -->
+                <div class="year-card" data-aos="fade-up">
+                    <div class="year-img"><img src="images/poster-rettathala.jpeg" alt="rettathala"></div>
+                    <div class="year-info">
+                        <h4>Retta Thala</h4>
+                        <div class="stat-highlight">Highest Grosser</div>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="year-img"><img src="images/Mahasena-poster.jpeg" alt="Mahasena"></div>
+                    <div class="year-info">
+                        <h4>மகாசேன</h4>
+                        <div class="stat-highlight">Award Winning Campaign</div>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="year-img"><img src="images/Anali-poster.jpeg" alt="Anali"></div>
+                    <div class="year-info">
+                        <h4>அனலி</h4>
+                        <div class="stat-highlight">3M+ Trailer Views</div>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="year-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="year-img"><img src="images/poster-gevi.jpeg" alt="poster-gevi"></div>
+                    <div class="year-info">
+                        <h4>BP 180</h4>
+                        <div class="stat-highlight">Top 10 on OTT</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Approach -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up" style="margin-bottom: 50px;">
+                <span class="section-subtitle">Our Secret Sauce</span>
+                <h2>Campaign Approach</h2>
+            </div>
+            
+            <div class="services-grid" style="grid-template-columns: repeat(4, 1fr);">
+                <div class="service-card" data-aos="fade-up" style="text-align: center;">
+                    <div class="service-icon-placeholder" style="margin: 0 auto 20px;"><i class="fas fa-crosshairs"></i></div>
+                    <h4 style="margin-bottom: 10px;">Targeted Strategies</h4>
+                    <p style="font-size: 0.9rem;">No spray and pray. We hit the exact demographic that will buy tickets.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+                    <div class="service-icon-placeholder" style="margin: 0 auto 20px;"><i class="fas fa-fire"></i></div>
+                    <h4 style="margin-bottom: 10px;">Trend-based Content</h4>
+                    <p style="font-size: 0.9rem;">Leveraging current viral trends to keep your movie relevant.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200" style="text-align: center;">
+                    <div class="service-icon-placeholder" style="margin: 0 auto 20px;"><i class="fas fa-handshake"></i></div>
+                    <h4 style="margin-bottom: 10px;">Influencer Collabs</h4>
+                    <p style="font-size: 0.9rem;">Partnering with micro and macro creators for organic reach.</p>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300" style="text-align: center;">
+                    <div class="service-icon-placeholder" style="margin: 0 auto 20px;"><i class="fas fa-mobile-alt"></i></div>
+                    <h4 style="margin-bottom: 10px;">Multi-Platform</h4>
+                    <p style="font-size: 0.9rem;">Omnichannel presence from Instagram Reels to YouTube Shorts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container" data-aos="fade-up">
+            <h2>Let's Make Your Next Campaign A Blockbuster</h2>
+            <p style="color: #A0AEC0; max-width: 600px; margin: 0 auto 32px;">Join the ranks of our successful clients and experience growth like never before.</p>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <a href="contact.html" class="btn btn-primary">Start Your Campaign</a>
+                <a href="contact.html" class="btn btn-outline" style="border-color: white; color: white;">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="footer-logo" style="display: flex; align-items: center; gap: 10px;">
+                        <img src="images/logo.png" alt="Logo" style="height: 150px; width: auto;">
+                        Sound Horn
+                    </a>
+                    <p>Premium digital marketing and film promotion agency helping brands grow through creative, data-driven strategies.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/soundhorndigital/"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/asjad-ahmed-70b555234/?skipRedirect=true"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="portfolio.html">Our Work</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Film Promotions</a></li>
+                        <li><a href="services.html">Social Media</a></li>
+                        <li><a href="services.html">Performance Ads</a></li>
+                        <li><a href="services.html">Web Design</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links" style="color: #A0AEC0;">
+                        <li style="display: flex; gap: 12px; margin-bottom: 16px;"><i class="fas fa-map-marker-alt" style="margin-top: 4px;"></i> 123 Digital Hub, Chennai, India</li>
+                        <li style="display: flex; gap: 12px; margin-bottom: 16px;"><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li style="display: flex; gap: 12px;"><i class="fas fa-envelope"></i> hello@soundhorn.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sound Horn Digital. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+function openWhatsApp() {
+    const phone = "+91 91235 97573";
+
+    // Try opening WhatsApp app
+    window.location.href = "whatsapp://send?phone=" + phone;
+
+    // Fallback to WhatsApp Web after short delay
+    setTimeout(() => {
+        window.open("https://wa.me/" + phone, "_blank");
+    }, 1000);
+}
+</script>
+</body>
+</html>
